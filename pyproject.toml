@@ -4,13 +4,17 @@ version = "0.1.0"
 description = "Agentic contract analysis with hybrid retrieval and standards triangulation"
 requires-python = ">=3.13"
 
-# Layer 1 only: ingestion + clause extraction. Nothing from Layers 2-6.
+# Layer 1 (ingestion) + Layers 2/3 (retrieval), 5 (risk rules), 6 (evaluation).
 dependencies = [
     "pydantic>=2.9",
     "pdfplumber>=0.11",
     "spacy>=3.8",
     "google-genai>=1.0",
     "python-dotenv>=1.0",
+    "rank-bm25>=0.2.2",
+    "wordllama>=0.3",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
 ]
 
 [project.optional-dependencies]
