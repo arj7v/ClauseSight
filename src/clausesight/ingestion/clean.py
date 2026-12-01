@@ -146,7 +146,14 @@ def _document_id(path: Path) -> str:
     yields the same Document.id and therefore the same Clause ids."""
     stem = path.stem.lower()
     stem = re.sub(r"[^a-z0-9]+", "-", stem).strip("-")
-    return stem[:80]
+    if len(stem) <= 80:
+        return stem
+    # Truncating alone collided on the CUAD corpus: 199 PDFs produced 190 ids, because long
+    # SEC filenames share their first 80 chars ('...Co-Branding Agreement' vs '...Agreement2').
+    # Colliding ids silently merged two contracts' clauses. A hash of the FULL stem keeps the
+    # id readable, deterministic, and unique.
+    digest = hashlib.sha1(stem.encode()).hexdigest()[:8]
+    return f"{stem[:71]}-{digest}"
 
 
 def extract(pdf_path: str | Path) -> tuple[Document, list[SourceLine]]:

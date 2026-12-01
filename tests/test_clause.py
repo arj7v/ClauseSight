@@ -97,3 +97,15 @@ def test_money_is_exact():
 
 def test_path_str_is_the_citation_label():
     assert _clause(section_path=("5", "5.6", "5.6.1")).path_str == "5 > 5.6 > 5.6.1"
+
+
+def test_document_id_unique_for_long_shared_prefix():
+    """Regression: CUAD filenames sharing their first 80 chars collided (199 PDFs -> 190 ids)."""
+    from pathlib import Path
+
+    from clausesight.ingestion.clean import _document_id
+
+    base = "PcquoteComInc_19990721_S-1A_EX-10.11_6377149_EX-10.11_Co-Branding Agreement_long_suffix"
+    a, b = _document_id(Path(base + ".pdf")), _document_id(Path(base + "2.pdf"))
+    assert a != b
+    assert a == _document_id(Path(base + ".pdf"))  # deterministic
