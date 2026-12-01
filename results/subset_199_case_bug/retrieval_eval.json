@@ -1,0 +1,346 @@
+{
+  "dataset": "CUAD v1 (contracts available locally, parsed from PDF by Layer 1)",
+  "contracts_with_queries": 176,
+  "train_queries": 973,
+  "test_queries": 829,
+  "test_contracts": 83,
+  "mean_clauses_per_test_contract": 122.2,
+  "random_baseline_hit@5_approx": 0.1341,
+  "overall_test": {
+    "BM25": {
+      "Hit@1": 0.5054,
+      "Hit@3": 0.7093,
+      "Hit@5": 0.7913,
+      "Hit@10": 0.8589,
+      "Recall@5": 0.6725,
+      "MRR": 0.6297,
+      "nDCG@10": 0.6225
+    },
+    "Dense (WordLlama)": {
+      "Hit@1": 0.3341,
+      "Hit@3": 0.5103,
+      "Hit@5": 0.5826,
+      "Hit@10": 0.6912,
+      "Recall@5": 0.4902,
+      "MRR": 0.4548,
+      "nDCG@10": 0.4496
+    },
+    "Hybrid RRF": {
+      "Hit@1": 0.4174,
+      "Hit@3": 0.6188,
+      "Hit@5": 0.7129,
+      "Hit@10": 0.8215,
+      "Recall@5": 0.6009,
+      "MRR": 0.5547,
+      "nDCG@10": 0.5536
+    },
+    "BM25 + type filter": {
+      "Hit@1": 0.5416,
+      "Hit@3": 0.7394,
+      "Hit@5": 0.8179,
+      "Hit@10": 0.8818,
+      "Recall@5": 0.6965,
+      "MRR": 0.6611,
+      "nDCG@10": 0.6556
+    },
+    "Hybrid RRF + type filter": {
+      "Hit@1": 0.4801,
+      "Hit@3": 0.6803,
+      "Hit@5": 0.7648,
+      "Hit@10": 0.8492,
+      "Recall@5": 0.6461,
+      "MRR": 0.6083,
+      "nDCG@10": 0.6067
+    },
+    "Hybrid + learned reranker": {
+      "Hit@1": 0.579,
+      "Hit@3": 0.7768,
+      "Hit@5": 0.8359,
+      "Hit@10": 0.8878,
+      "Recall@5": 0.7152,
+      "MRR": 0.6914,
+      "nDCG@10": 0.6778
+    }
+  },
+  "significance": {
+    "mrr_gain_reranker_vs_bm25": 0.0618,
+    "ci95": [
+      0.0488,
+      0.0754
+    ],
+    "bootstrap_resamples": 5000
+  },
+  "per_category_test_hit@5": {
+    "Governing Law": {
+      "n": 75,
+      "BM25": 0.9867,
+      "Dense (WordLlama)": 0.92,
+      "Hybrid RRF": 0.9733,
+      "Hybrid + learned reranker": 1.0
+    },
+    "License Grant": {
+      "n": 64,
+      "BM25": 0.6719,
+      "Dense (WordLlama)": 0.4062,
+      "Hybrid RRF": 0.6562,
+      "Hybrid + learned reranker": 0.7656
+    },
+    "Anti-Assignment": {
+      "n": 62,
+      "BM25": 0.9194,
+      "Dense (WordLlama)": 0.9194,
+      "Hybrid RRF": 0.9355,
+      "Hybrid + learned reranker": 0.9516
+    },
+    "Cap On Liability": {
+      "n": 49,
+      "BM25": 0.8776,
+      "Dense (WordLlama)": 0.2857,
+      "Hybrid RRF": 0.4898,
+      "Hybrid + learned reranker": 0.8776
+    },
+    "Audit Rights": {
+      "n": 41,
+      "BM25": 0.9268,
+      "Dense (WordLlama)": 0.6829,
+      "Hybrid RRF": 0.9512,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Revenue/Profit Sharing": {
+      "n": 37,
+      "BM25": 0.7568,
+      "Dense (WordLlama)": 0.5135,
+      "Hybrid RRF": 0.5676,
+      "Hybrid + learned reranker": 0.7568
+    },
+    "Exclusivity": {
+      "n": 37,
+      "BM25": 0.3784,
+      "Dense (WordLlama)": 0.1892,
+      "Hybrid RRF": 0.3514,
+      "Hybrid + learned reranker": 0.4324
+    },
+    "Non-Transferable License": {
+      "n": 36,
+      "BM25": 0.8889,
+      "Dense (WordLlama)": 0.3889,
+      "Hybrid RRF": 0.6667,
+      "Hybrid + learned reranker": 0.8333
+    },
+    "Renewal Term": {
+      "n": 34,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 0.9412,
+      "Hybrid RRF": 1.0,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Post-Termination Services": {
+      "n": 33,
+      "BM25": 0.7576,
+      "Dense (WordLlama)": 0.6364,
+      "Hybrid RRF": 0.7273,
+      "Hybrid + learned reranker": 0.8182
+    },
+    "Termination For Convenience": {
+      "n": 28,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 0.8571,
+      "Hybrid RRF": 0.9643,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Change Of Control": {
+      "n": 27,
+      "BM25": 0.963,
+      "Dense (WordLlama)": 0.8519,
+      "Hybrid RRF": 0.963,
+      "Hybrid + learned reranker": 0.9259
+    },
+    "Minimum Commitment": {
+      "n": 27,
+      "BM25": 0.8519,
+      "Dense (WordLlama)": 0.4444,
+      "Hybrid RRF": 0.6667,
+      "Hybrid + learned reranker": 0.8519
+    },
+    "Non-Compete": {
+      "n": 26,
+      "BM25": 0.5,
+      "Dense (WordLlama)": 0.3077,
+      "Hybrid RRF": 0.4615,
+      "Hybrid + learned reranker": 0.6154
+    },
+    "Uncapped Liability": {
+      "n": 25,
+      "BM25": 0.8,
+      "Dense (WordLlama)": 0.2,
+      "Hybrid RRF": 0.4,
+      "Hybrid + learned reranker": 0.88
+    },
+    "Covenant Not To Sue": {
+      "n": 24,
+      "BM25": 0.5,
+      "Dense (WordLlama)": 0.2083,
+      "Hybrid RRF": 0.3333,
+      "Hybrid + learned reranker": 0.5
+    },
+    "Insurance": {
+      "n": 23,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 0.9565,
+      "Hybrid RRF": 1.0,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Ip Ownership Assignment": {
+      "n": 23,
+      "BM25": 0.5217,
+      "Dense (WordLlama)": 0.3478,
+      "Hybrid RRF": 0.3913,
+      "Hybrid + learned reranker": 0.6522
+    },
+    "Affiliate License-Licensee": {
+      "n": 20,
+      "BM25": 0.45,
+      "Dense (WordLlama)": 0.65,
+      "Hybrid RRF": 0.6,
+      "Hybrid + learned reranker": 0.75
+    },
+    "Rofr/Rofo/Rofn": {
+      "n": 20,
+      "BM25": 0.85,
+      "Dense (WordLlama)": 0.3,
+      "Hybrid RRF": 0.75,
+      "Hybrid + learned reranker": 0.85
+    },
+    "Notice Period To Terminate Renewal": {
+      "n": 17,
+      "BM25": 0.7647,
+      "Dense (WordLlama)": 1.0,
+      "Hybrid RRF": 0.8824,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Irrevocable Or Perpetual License": {
+      "n": 14,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 0.5,
+      "Hybrid RRF": 0.7143,
+      "Hybrid + learned reranker": 0.9286
+    },
+    "Competitive Restriction Exception": {
+      "n": 14,
+      "BM25": 0.6429,
+      "Dense (WordLlama)": 0.4286,
+      "Hybrid RRF": 0.7143,
+      "Hybrid + learned reranker": 0.7143
+    },
+    "Warranty Duration": {
+      "n": 12,
+      "BM25": 0.75,
+      "Dense (WordLlama)": 0.9167,
+      "Hybrid RRF": 0.8333,
+      "Hybrid + learned reranker": 0.8333
+    },
+    "Volume Restriction": {
+      "n": 9,
+      "BM25": 0.2222,
+      "Dense (WordLlama)": 0.0,
+      "Hybrid RRF": 0.1111,
+      "Hybrid + learned reranker": 0.3333
+    },
+    "Joint Ip Ownership": {
+      "n": 8,
+      "BM25": 0.875,
+      "Dense (WordLlama)": 1.0,
+      "Hybrid RRF": 1.0,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Non-Disparagement": {
+      "n": 7,
+      "BM25": 0.4286,
+      "Dense (WordLlama)": 0.1429,
+      "Hybrid RRF": 0.1429,
+      "Hybrid + learned reranker": 0.4286
+    },
+    "No-Solicit Of Employees": {
+      "n": 6,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 1.0,
+      "Hybrid RRF": 1.0,
+      "Hybrid + learned reranker": 1.0
+    },
+    "No-Solicit Of Customers": {
+      "n": 5,
+      "BM25": 0.8,
+      "Dense (WordLlama)": 0.6,
+      "Hybrid RRF": 0.4,
+      "Hybrid + learned reranker": 0.8
+    },
+    "Third Party Beneficiary": {
+      "n": 5,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 0.6,
+      "Hybrid RRF": 0.8,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Most Favored Nation": {
+      "n": 5,
+      "BM25": 0.8,
+      "Dense (WordLlama)": 0.4,
+      "Hybrid RRF": 0.8,
+      "Hybrid + learned reranker": 0.8
+    },
+    "Liquidated Damages": {
+      "n": 5,
+      "BM25": 0.6,
+      "Dense (WordLlama)": 0.6,
+      "Hybrid RRF": 0.6,
+      "Hybrid + learned reranker": 0.6
+    },
+    "Affiliate License-Licensor": {
+      "n": 4,
+      "BM25": 0.25,
+      "Dense (WordLlama)": 0.25,
+      "Hybrid RRF": 0.25,
+      "Hybrid + learned reranker": 0.75
+    },
+    "Unlimited/All-You-Can-Eat-License": {
+      "n": 4,
+      "BM25": 0.75,
+      "Dense (WordLlama)": 0.25,
+      "Hybrid RRF": 0.75,
+      "Hybrid + learned reranker": 0.75
+    },
+    "Price Restrictions": {
+      "n": 2,
+      "BM25": 0.5,
+      "Dense (WordLlama)": 0.0,
+      "Hybrid RRF": 0.0,
+      "Hybrid + learned reranker": 1.0
+    },
+    "Source Code Escrow": {
+      "n": 1,
+      "BM25": 1.0,
+      "Dense (WordLlama)": 1.0,
+      "Hybrid RRF": 1.0,
+      "Hybrid + learned reranker": 1.0
+    }
+  },
+  "reranker_coefficients": {
+    "bm25_z": 0.421,
+    "dense": -1.243,
+    "dense_z": -0.094,
+    "rrf": 1.771,
+    "inv_rank_bm25": 1.282,
+    "inv_rank_dense": 0.999,
+    "type_match": 2.816,
+    "type_match_own_heading": -0.327,
+    "is_unclassified": 0.734,
+    "log_len": 0.285,
+    "depth": 0.256
+  },
+  "latency_ms_median": {
+    "bm25": 0.207,
+    "dense": 0.004,
+    "rerank": 0.061
+  },
+  "index_build_seconds_all_contracts": 8.9
+}

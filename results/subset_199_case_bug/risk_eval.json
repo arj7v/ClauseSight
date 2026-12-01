@@ -1,0 +1,406 @@
+{
+  "rules": 16,
+  "risk_flag_types": 10,
+  "train": {
+    "contracts": 98,
+    "per_category": {
+      "Cap On Liability": {
+        "prevalence": 0.571,
+        "precision": 0.9697,
+        "recall": 0.5714,
+        "f1": 0.7191,
+        "tp": 32,
+        "fp": 1,
+        "fn": 24,
+        "tn": 41,
+        "citation_accuracy": 0.75
+      },
+      "Uncapped Liability": {
+        "prevalence": 0.316,
+        "precision": 0.7647,
+        "recall": 0.4194,
+        "f1": 0.5417,
+        "tp": 13,
+        "fp": 4,
+        "fn": 18,
+        "tn": 63,
+        "citation_accuracy": 0.6923
+      },
+      "Liquidated Damages": {
+        "prevalence": 0.102,
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "tn": 88,
+        "citation_accuracy": 1.0
+      },
+      "Non-Compete": {
+        "prevalence": 0.296,
+        "precision": 0.5833,
+        "recall": 0.2414,
+        "f1": 0.3415,
+        "tp": 7,
+        "fp": 5,
+        "fn": 22,
+        "tn": 64,
+        "citation_accuracy": 0.2857
+      },
+      "Exclusivity": {
+        "prevalence": 0.449,
+        "precision": 0.68,
+        "recall": 0.7727,
+        "f1": 0.7234,
+        "tp": 34,
+        "fp": 16,
+        "fn": 10,
+        "tn": 38,
+        "citation_accuracy": 0.5882
+      },
+      "Anti-Assignment": {
+        "prevalence": 0.755,
+        "precision": 0.9831,
+        "recall": 0.7838,
+        "f1": 0.8722,
+        "tp": 58,
+        "fp": 1,
+        "fn": 16,
+        "tn": 23,
+        "citation_accuracy": 0.931
+      },
+      "Change Of Control": {
+        "prevalence": 0.327,
+        "precision": 0.7419,
+        "recall": 0.7188,
+        "f1": 0.7302,
+        "tp": 23,
+        "fp": 8,
+        "fn": 9,
+        "tn": 58,
+        "citation_accuracy": 0.5217
+      },
+      "Audit Rights": {
+        "prevalence": 0.5,
+        "precision": 0.8696,
+        "recall": 0.8163,
+        "f1": 0.8421,
+        "tp": 40,
+        "fp": 6,
+        "fn": 9,
+        "tn": 43,
+        "citation_accuracy": 0.65
+      },
+      "Insurance": {
+        "prevalence": 0.316,
+        "precision": 0.9091,
+        "recall": 0.9677,
+        "f1": 0.9375,
+        "tp": 30,
+        "fp": 3,
+        "fn": 1,
+        "tn": 64,
+        "citation_accuracy": 0.9
+      },
+      "Termination For Convenience": {
+        "prevalence": 0.347,
+        "precision": 0.4737,
+        "recall": 0.5294,
+        "f1": 0.5,
+        "tp": 18,
+        "fp": 20,
+        "fn": 16,
+        "tn": 44,
+        "citation_accuracy": 0.5556
+      },
+      "Most Favored Nation": {
+        "prevalence": 0.041,
+        "precision": 0.6667,
+        "recall": 0.5,
+        "f1": 0.5714,
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "tn": 93,
+        "citation_accuracy": 1.0
+      },
+      "Rofr/Rofo/Rofn": {
+        "prevalence": 0.153,
+        "precision": 1.0,
+        "recall": 0.4667,
+        "f1": 0.6364,
+        "tp": 7,
+        "fp": 0,
+        "fn": 8,
+        "tn": 83,
+        "citation_accuracy": 0.4286
+      },
+      "No-Solicit Of Employees": {
+        "prevalence": 0.061,
+        "precision": 0.1333,
+        "recall": 1.0,
+        "f1": 0.2353,
+        "tp": 6,
+        "fp": 39,
+        "fn": 0,
+        "tn": 53,
+        "citation_accuracy": 0.5
+      },
+      "Source Code Escrow": {
+        "prevalence": 0.031,
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "tp": 1,
+        "fp": 1,
+        "fn": 2,
+        "tn": 94,
+        "citation_accuracy": 0.0
+      },
+      "Covenant Not To Sue": {
+        "prevalence": 0.276,
+        "precision": 0.5,
+        "recall": 0.5556,
+        "f1": 0.5263,
+        "tp": 15,
+        "fp": 15,
+        "fn": 12,
+        "tn": 56,
+        "citation_accuracy": 0.6
+      },
+      "Governing Law": {
+        "prevalence": 0.867,
+        "precision": 1.0,
+        "recall": 0.8941,
+        "f1": 0.9441,
+        "tp": 76,
+        "fp": 0,
+        "fn": 9,
+        "tn": 13,
+        "citation_accuracy": 0.7763
+      }
+    },
+    "micro": {
+      "precision": 0.7541,
+      "recall": 0.6943,
+      "f1": 0.723
+    },
+    "macro_f1": 0.642,
+    "citation_accuracy_weighted": 0.7228
+  },
+  "test": {
+    "contracts": 90,
+    "per_category": {
+      "Cap On Liability": {
+        "prevalence": 0.544,
+        "precision": 0.9615,
+        "recall": 0.5102,
+        "f1": 0.6667,
+        "tp": 25,
+        "fp": 1,
+        "fn": 24,
+        "tn": 40,
+        "citation_accuracy": 0.96
+      },
+      "Uncapped Liability": {
+        "prevalence": 0.278,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667,
+        "tp": 15,
+        "fp": 5,
+        "fn": 10,
+        "tn": 60,
+        "citation_accuracy": 0.9333
+      },
+      "Liquidated Damages": {
+        "prevalence": 0.056,
+        "precision": 0.6667,
+        "recall": 0.4,
+        "f1": 0.5,
+        "tp": 2,
+        "fp": 1,
+        "fn": 3,
+        "tn": 84,
+        "citation_accuracy": 0.5
+      },
+      "Non-Compete": {
+        "prevalence": 0.289,
+        "precision": 0.7333,
+        "recall": 0.4231,
+        "f1": 0.5366,
+        "tp": 11,
+        "fp": 4,
+        "fn": 15,
+        "tn": 60,
+        "citation_accuracy": 0.4545
+      },
+      "Exclusivity": {
+        "prevalence": 0.411,
+        "precision": 0.6829,
+        "recall": 0.7568,
+        "f1": 0.7179,
+        "tp": 28,
+        "fp": 13,
+        "fn": 9,
+        "tn": 40,
+        "citation_accuracy": 0.5
+      },
+      "Anti-Assignment": {
+        "prevalence": 0.689,
+        "precision": 1.0,
+        "recall": 0.7903,
+        "f1": 0.8829,
+        "tp": 49,
+        "fp": 0,
+        "fn": 13,
+        "tn": 28,
+        "citation_accuracy": 1.0
+      },
+      "Change Of Control": {
+        "prevalence": 0.3,
+        "precision": 0.6667,
+        "recall": 0.7407,
+        "f1": 0.7018,
+        "tp": 20,
+        "fp": 10,
+        "fn": 7,
+        "tn": 53,
+        "citation_accuracy": 0.6
+      },
+      "Audit Rights": {
+        "prevalence": 0.456,
+        "precision": 0.9024,
+        "recall": 0.9024,
+        "f1": 0.9024,
+        "tp": 37,
+        "fp": 4,
+        "fn": 4,
+        "tn": 45,
+        "citation_accuracy": 0.5676
+      },
+      "Insurance": {
+        "prevalence": 0.256,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "tn": 67,
+        "citation_accuracy": 0.8261
+      },
+      "Termination For Convenience": {
+        "prevalence": 0.322,
+        "precision": 0.5,
+        "recall": 0.7586,
+        "f1": 0.6027,
+        "tp": 22,
+        "fp": 22,
+        "fn": 7,
+        "tn": 39,
+        "citation_accuracy": 0.7273
+      },
+      "Most Favored Nation": {
+        "prevalence": 0.056,
+        "precision": 0.6667,
+        "recall": 0.4,
+        "f1": 0.5,
+        "tp": 2,
+        "fp": 1,
+        "fn": 3,
+        "tn": 84,
+        "citation_accuracy": 0.5
+      },
+      "Rofr/Rofo/Rofn": {
+        "prevalence": 0.222,
+        "precision": 1.0,
+        "recall": 0.55,
+        "f1": 0.7097,
+        "tp": 11,
+        "fp": 0,
+        "fn": 9,
+        "tn": 70,
+        "citation_accuracy": 0.9091
+      },
+      "No-Solicit Of Employees": {
+        "prevalence": 0.067,
+        "precision": 0.1613,
+        "recall": 0.8333,
+        "f1": 0.2703,
+        "tp": 5,
+        "fp": 26,
+        "fn": 1,
+        "tn": 58,
+        "citation_accuracy": 0.6
+      },
+      "Source Code Escrow": {
+        "prevalence": 0.011,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "tn": 88,
+        "citation_accuracy": 0.0
+      },
+      "Covenant Not To Sue": {
+        "prevalence": 0.267,
+        "precision": 0.5294,
+        "recall": 0.375,
+        "f1": 0.439,
+        "tp": 9,
+        "fp": 8,
+        "fn": 15,
+        "tn": 58,
+        "citation_accuracy": 0.5556
+      },
+      "Governing Law": {
+        "prevalence": 0.833,
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9362,
+        "tp": 66,
+        "fp": 0,
+        "fn": 9,
+        "tn": 15,
+        "citation_accuracy": 0.8485
+      }
+    },
+    "micro": {
+      "precision": 0.7725,
+      "recall": 0.7165,
+      "f1": 0.7434
+    },
+    "macro_f1": 0.6687,
+    "citation_accuracy_weighted": 0.7669
+  },
+  "example_flags": {
+    "document_id": "2themartcominc-19990826-10-12g-ex-10-10-6700288-ex-10-10-co-branding-ag-78afdc32",
+    "flags": [
+      {
+        "flag": "UNCAPPED_LIABILITY_CARVE_OUT",
+        "severity": "high",
+        "basis": "Uncapped Liability",
+        "mode": "present",
+        "citations": [
+          "2themartcominc-19990826-10-12g-ex-10-10-6700288-ex-10-10-co-branding-ag-78afdc32|body|10",
+          "2themartcominc-19990826-10-12g-ex-10-10-6700288-ex-10-10-co-branding-ag-78afdc32|body|12/12.4"
+        ],
+        "rules_version": "risk-rules-0.2.0"
+      },
+      {
+        "flag": "TERMINATION_FOR_CONVENIENCE",
+        "severity": "medium",
+        "basis": "Termination For Convenience",
+        "mode": "present",
+        "citations": [
+          "2themartcominc-19990826-10-12g-ex-10-10-6700288-ex-10-10-co-branding-ag-78afdc32|body|8/8.5"
+        ],
+        "rules_version": "risk-rules-0.2.0"
+      }
+    ]
+  }
+}

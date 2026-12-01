@@ -1,0 +1,69 @@
+{
+  "pdfs_ingested": 510,
+  "pdfs_total": 510,
+  "parse_failures": 0,
+  "documents_with_zero_clauses": 30,
+  "median_seconds_per_pdf": 0.82,
+  "pages_total": 9348,
+  "pages_median": 11.0,
+  "clauses_total": 47058,
+  "clauses_per_doc_median": 65.0,
+  "clauses_with_own_heading": 0.3607,
+  "classified_share": 0.408,
+  "classified_own_heading_share": 0.1494,
+  "classified_inherited_share": 0.2586,
+  "top_types": [
+    [
+      "unclassified",
+      27859
+    ],
+    [
+      "definitions",
+      4593
+    ],
+    [
+      "boilerplate",
+      2054
+    ],
+    [
+      "termination",
+      2000
+    ],
+    [
+      "payment",
+      1707
+    ],
+    [
+      "warranty",
+      1241
+    ],
+    [
+      "license_grant",
+      1009
+    ],
+    [
+      "confidentiality",
+      990
+    ],
+    [
+      "indemnification",
+      796
+    ],
+    [
+      "assignment",
+      587
+    ],
+    [
+      "term_and_renewal",
+      559
+    ],
+    [
+      "ip_ownership",
+      546
+    ]
+  ],
+  "gold_clauses_checked": 8070,
+  "gold_clauses_classified_share": 0.5285,
+  "type_agreement_when_classified": 0.54,
+  "citation_offset_invariant": "checked on every clause during ingest (pipeline.ingest); 0 violations"
+}
