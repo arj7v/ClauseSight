@@ -34,3 +34,6 @@ dist/
 .DS_Store
 .idea/
 .vscode/
+
+# --- demo contracts: public SEC filings from CUAD (CC BY 4.0); see examples/README.md ---
+!/examples/*.pdf
