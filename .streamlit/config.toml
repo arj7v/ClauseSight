@@ -1,0 +1,24 @@
+[client]
+toolbarMode = "minimal"
+
+# Design system (ui-ux-pro-max, "legal tech contract review"): Minimalism / Swiss style,
+# authority navy + amber accent on slate neutrals, EB Garamond headings + Lato body.
+[theme]
+base = "light"
+primaryColor = "#1E3A8A"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#0F172A"
+linkColor = "#1E3A8A"
+borderColor = "#CBD5E1"
+dataframeBorderColor = "#E2E8F0"
+showWidgetBorder = true
+baseRadius = "small"
+font = "Lato:https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
+headingFont = "EB Garamond:https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+
+[server]
+maxUploadSize = 50
