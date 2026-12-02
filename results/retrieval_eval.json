@@ -338,9 +338,9 @@
     "depth": 0.232
   },
   "latency_ms_median": {
-    "bm25": 0.192,
+    "bm25": 0.188,
     "dense": 0.002,
-    "rerank": 0.038
+    "rerank": 0.039
   },
-  "index_build_seconds_all_contracts": 18.3
+  "index_build_seconds_all_contracts": 18.1
 }

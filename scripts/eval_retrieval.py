@@ -9,6 +9,7 @@ Only the learned reranker uses TRAIN; every number reported is on TEST.
 
 import hashlib
 import json
+import pickle
 import sqlite3
 import statistics
 import sys
@@ -112,6 +113,10 @@ def main(db_path: str, cuad_json: str, out_dir: str = "results") -> None:
     Xtr = np.vstack([p["X"][p["cand"]] for p in tr])
     ytr = np.concatenate([p["y"][p["cand"]] for p in tr])
     model = train(Xtr, ytr)
+    # Saved so the demo app scores with exactly the model whose TEST numbers are reported.
+    Path(out_dir).mkdir(exist_ok=True)
+    with open(Path(out_dir, "reranker.pkl"), "wb") as fh:
+        pickle.dump(model, fh)
     for p in per_query:
         s = p["h"] * 0 - 1e9                       # non-candidates stay at the bottom
         t = time.perf_counter()

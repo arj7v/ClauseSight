@@ -18,6 +18,12 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# Demo front end (streamlit run app.py). Gemini answer is optional, via GEMINI_API_KEY in .env.
+demo = [
+    "streamlit>=1.40",
+    "pandas>=2.2",
+    "reportlab>=4.0",
+]
 dev = [
     "pytest>=8.0",
     "ruff>=0.6",
