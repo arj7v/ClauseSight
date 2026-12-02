@@ -1,0 +1,847 @@
+{
+  "pipeline": "learned-reranker top-5 -> grounded answer (structured output, enum-constrained citations)",
+  "backend": "ollama",
+  "model": "qwen3.5:9b",
+  "weights_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+  "fallbacks": "none (pinned)",
+  "decoding": "temperature 0, seed 0",
+  "k": 5,
+  "seed": 0,
+  "split": "test",
+  "date": "2026-12-02",
+  "summary": {
+    "answerable": {
+      "n": 20,
+      "retrieval_hit_at_k": 0.85,
+      "answered": 0.8,
+      "fully_supported": 0.8,
+      "correct_and_cites_gold": 0.8,
+      "citation_precision_vs_gold": 0.4872,
+      "citation_validity": 1.0,
+      "abstained_although_gold_retrieved": 0.05,
+      "abstained_because_retrieval_missed": 0.15,
+      "correct_and_cites_gold_ci95": [
+        0.584,
+        0.919
+      ]
+    },
+    "unanswerable": {
+      "n": 10,
+      "correct_abstention": 0.8,
+      "answered_anyway": 0.2,
+      "correct_abstention_ci95": [
+        0.49,
+        0.943
+      ]
+    },
+    "errors": 0
+  },
+  "questions": [
+    {
+      "kind": "answerable",
+      "doc_id": "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement",
+      "category": "License Grant",
+      "question": "License Grant. Does the contract contain a license granted by one party to its counterparty?",
+      "gold": [
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.1/a"
+      ],
+      "retrieved": [
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.5",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 1/Control",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.1/a",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.1/b",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 8/8.2/b"
+      ],
+      "status": "supported",
+      "cited": [
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.1/a",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.1/b",
+        "sigatechnologiesinc-20190603-8-k-ex-10-1-11695818-ex-10-1-promotion-agreement|body|ARTICLE 2/2.5"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "SIGA grants MMT an exclusive right and license to Promote the Product in the Field in the Territory under SIGA Intellectual Property. This license is exclusive even as to SIGA with respect to rights to Promote the Product in the Field in the Territory, except as set forth in Section 2.4. MMT may not grant sublicenses to any Affiliate or Third Party without the prior written approval of SIGA. SIGA acknowledges that it has not granted any license to MMT to Develop or Manufacture the Product.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 22.16,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8",
+      "category": "Revenue/Profit Sharing",
+      "question": "Revenue/Profit Sharing. Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+      "gold": [
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|6/6.1"
+      ],
+      "retrieved": [
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-d|2",
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|1/IMNTV-Mobile-Product",
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|6/6.1",
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|5/5.3",
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|2/2.3"
+      ],
+      "status": "supported",
+      "cited": [
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-d|2",
+        "globaltechnologiesgroupinc-20050928-10ksb-ex-10-9-4148808-ex-10-9-conte-3f55b5d8|exhibit:exhibit-a|6/6.1"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "Starting October 1, 2005, revenue sharing terms between IMNTV and MobileVision take effect when China Unicom Tianjin begins charging for the streaming service. Distributor must pay IMNTV 55% of subscriber revenue for subscription based services broadcasting IMNTV content only, net of telecom percentage. These payments are made quarterly based on a Structure agreed upon jointly and in writing regarding pricing. Distributor will pay IMNTV a proportionate or pro-rated portion of the Full Month Payment if it receives partial month fees from Recurring Subscribers.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 23.54,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699",
+      "category": "Change Of Control",
+      "question": "Change Of Control. Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+      "gold": [
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 14/14.2/14.2.6",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 15/15.6",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 6/6.7/6.7.1",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 6/6.7/6.7.2"
+      ],
+      "retrieved": [
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 15/15.6",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 6/6.7/6.7.2",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 1/1.1/1.1.25",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 1/1.1/1.1.117",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 11/11.4/11.4.1"
+      ],
+      "status": "supported",
+      "cited": [
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 1/1.1/1.1.25",
+        "phasebiopharmaceuticalsinc-20200330-10-k-ex-10-21-12086810-ex-10-21-dev-151bc699|body|ARTICLE 6/6.7/6.7.2"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "A 'Change of Control' regarding PB is defined as a merger resulting in less than 50% voting power retention, a Third Party acquiring 50% or more voting power, or the sale of all or substantially all of PB's business or assets. If a Change of Control occurs, PB or its successor has the right to make a one-time 'Change of Control Buy-Out Payment' in lieu of remaining Approval Payments within 120 days following the closing. To exercise this right, PB or its successor must provide written notice to SFJ no later than [***] after the date of closing of such Change of Control. The Change of Control Buy-Out Payment will be calculated based on a discount rate of [***] percent ([***]%).",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 40.88,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement",
+      "category": "Cap On Liability",
+      "question": "Cap On Liability. Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+      "gold": [
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|11/f",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|12/c",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|14",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|2/d"
+      ],
+      "retrieved": [
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|12/c",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|14",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|10/c",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|8/f",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|15/b/i"
+      ],
+      "status": "supported",
+      "cited": [
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|14",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|8/f",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|15/b/i"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "Section 14 limits liability so that a party's liability shall not exceed the amounts paid by MBE and the MBE Centers to the Company pursuant to this Agreement. Section 14 further states that neither party will be liable for lost profits, costs of procurement, or consequential, incidental, special, indirect, or exemplary damages. Section 8(f) requires MBE to hold the Company harmless from claims and liability arising from MBE's failure to report or pay taxes, duties, and assessments. Section 15(b)(i) allows termination if a breach is not cured within thirty (30) days or forty five (45) days depending on the nature of the breach.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 26.55,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042",
+      "category": "Renewal Term",
+      "question": "Renewal Term. What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+      "gold": [
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|4/4.1"
+      ],
+      "retrieved": [
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|exhibit:exhibit-a|3",
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|4/4.1",
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|5/5.1",
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|2/2.3",
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|7/7.1/a"
+      ],
+      "status": "supported",
+      "cited": [
+        "gpaqacquisitionholdingsinc-20200123-s-4a-ex-10-6-11951677-ex-10-6-licen-627ae042|body|4/4.1"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The agreement shall automatically renew for successive five (5)-year terms after the initial term expires. This automatic renewal occurs unless either Party gives written notice of intent not to renew at least six (6) months prior to the expiration of the then-current Term. If one party elects not to renew and the other wishes to continue, the Parties shall attempt in good faith to negotiate an amendment to renew the Term. Such good faith negotiation continues until both Parties agree to cease negotiations or until expiration of the Term.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 24.85,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement",
+      "category": "Non-Transferable License",
+      "question": "Non-Transferable License. Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+      "gold": [
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/A#2",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|7/E#2"
+      ],
+      "retrieved": [
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/A#2",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/B",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|18/18.09",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|18/18.01",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/A"
+      ],
+      "status": "supported",
+      "cited": [
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/A#2",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/A",
+        "airtechinternationalgroupinc-05-08-2000-ex-10-4-franchise-agreement|exhibit:exhibit-b|12/B"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The contract states that the licensee shall not sell, assign, transfer, convey, give away, mortgage or otherwise encumber any interest in the Franchise without the prior written consent of AIRSOPURE. The contract grants AIRSOPURE the right to transfer or assign all or any part of its rights or obligations in this Agreement to any person or legal entity. The contract states that AIRSOPURE may sell or assign any of its assets, including without limitation the Licensed Marks, the system or Products, to any person or legal entity without liability or obligation to You. The contract states that nothing in the Agreement shall obligate AIRSOPURE to remain in the indoor air purification business if it exercises its right to assign this Agreement or its assets to a third Party.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 24.41,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement",
+      "category": "Covenant Not To Sue",
+      "question": "Covenant Not To Sue. Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+      "gold": [
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|8",
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|9/9.3"
+      ],
+      "retrieved": [
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|8",
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|12/12.1",
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|13/13.3",
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|13/13.4",
+        "edietscominc-20001030-10qsb-ex-10-4-2606646-ex-10-4-co-branding-agreement|body|15/15.1"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 25.59,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement",
+      "category": "Competitive Restriction Exception",
+      "question": "Competitive Restriction Exception. This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above.",
+      "gold": [
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.20"
+      ],
+      "retrieved": [
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/4.4",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/4.2",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/4.3",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/1.1"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 27.89,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2",
+      "category": "Non-Disparagement",
+      "question": "Non-Disparagement. Is there a requirement on a party not to disparage the counterparty?",
+      "gold": [
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|2/i"
+      ],
+      "retrieved": [
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|10",
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|9",
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|12",
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|3",
+        "innerscopehearingtechnologiesinc-20181109-8-k-ex-10-6-11419704-ex-10-6--768257b2|body|1"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 12.07,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement",
+      "category": "Governing Law",
+      "question": "Governing Law. Which state/country's law governs the interpretation of the contract?",
+      "gold": [
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/24.2"
+      ],
+      "retrieved": [
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/24.2",
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/18.1/f",
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/1.2",
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/17.1",
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/9.3"
+      ],
+      "status": "supported",
+      "cited": [
+        "impcotechnologiesinc-04-15-2003-ex-10-65-joint-venture-agreement|body|1.1/24.2"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The Agreement shall be governed by and construed in accordance with the laws of India. The Delhi Courts shall have exclusive jurisdiction over any legal proceedings in respect of this Agreement. The Parties hereby stipulate irrevocably that they hereby submit to the exclusive jurisdiction of the above-referred courts. For such purpose, the Parties hereby waive all and any challenges to the exclusive jurisdiction of the above referred courts.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 22.61,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement",
+      "category": "Non-Transferable License",
+      "question": "Non-Transferable License. Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+      "gold": [
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.8"
+      ],
+      "retrieved": [
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/9.3/9.3.4",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/9.3/9.3.6",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.5/16.5.9",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.8",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.5"
+      ],
+      "status": "supported",
+      "cited": [
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/9.3/9.3.4",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/9.3/9.3.6",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.5",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.8",
+        "gooseheadinsurance-inc-04-02-2018-ex-10-6-franchise-agreement|body|1.1/16.5/16.5.9"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The contract states that the license granted for Proprietary Marks is non-exclusive and does not give ownership interest. The agreement requires that any transfer of obligations or material assets must satisfy conditions set forth in Section 16.5. Transfers to a third party operating a similar business without the System and Proprietary Marks are prohibited. Transfers may require payment of a transfer fee equal to fifteen percent (15%) or one hundred percent (100%) of the Initial Franchise Fee.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 21.45,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement",
+      "category": "Change Of Control",
+      "question": "Change Of Control. Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+      "gold": [
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|14/14.4"
+      ],
+      "retrieved": [
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|14/14.4",
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|6/6.2",
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|8/8.3/8.3.1.1/8.3.2.1",
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|10/10.1",
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|14/14.12"
+      ],
+      "status": "supported",
+      "cited": [
+        "tomonlineinc-20060501-20-f-ex-4-46-749700-ex-4-46-co-branding-agreement|body|14/14.4"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "Under Section 14.4, Skype or Skype Holding may assign this Agreement to a third party without consent in the event of a merger, reorganization, or sale of all or substantially all of their assets or voting securities. In such an event, written notice of the assignment must be delivered to Online BVI and the Company. The assignee must assume all responsibilities and obligations provided herein. Any attempt at assignment in violation of Section 14.4 shall be null and void.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 30.78,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement",
+      "category": "Audit Rights",
+      "question": "Audit Rights. Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+      "gold": [
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|4#2",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|5/5.8"
+      ],
+      "retrieved": [
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|4#2",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|5/5.8",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|body|6/6.2",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|body|3/3.3",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|body|3/3.4"
+      ],
+      "status": "supported",
+      "cited": [
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|4#2",
+        "raesystemsinc-20001114-10-q-ex-10-57-2631790-ex-10-57-co-branding-agreement|exhibit:exhibit-c|5/5.8"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "NETTAXI has the right to appoint an independent accounting firm or agent to examine SpinRecords.com's books, records, and accounts during normal business hours upon reasonable prior notice. This audit right is exercisable not more than once every twelve (12) months and is limited to verifying amounts due by SpinRecords.com to NETTAXI. NETTAXI also has the right to cause a certified public accountant to inspect portions of books and records relating to royalties owed upon notice of not less than seven (7) business days. The contract does not grant a right to audit physical locations, only books, records, and accounts.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 27.9,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1",
+      "category": "Renewal Term",
+      "question": "Renewal Term. What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+      "gold": [
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|body|10/18.1"
+      ],
+      "retrieved": [
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|body|10/18.1",
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|exhibit:exhibit-f|p1",
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|body|8/6.6",
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|exhibit:exhibit-g|6",
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|body|8/6.7"
+      ],
+      "status": "supported",
+      "cited": [
+        "scansourceinc-20190822-10-k-ex-10-38-11793958-ex-10-38-distributor-agreement1|body|10/18.1"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The Agreement continues for a period of two (2) years unless extended or terminated. Cisco may extend the term by written notice given at least thirty (30) days prior to expiration, up to a maximum of one (1) year beyond the then-current expiration date. Any extension shall be on the same terms and conditions then in force, except as may be mutually agreed in writing by the parties. If Cisco intends not to renew, it will provide written notice of same to Distributor.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 29.55,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement",
+      "category": "Anti-Assignment",
+      "question": "Anti-Assignment. Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": [
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/a",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/b"
+      ],
+      "retrieved": [
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 16/16.8/b",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/b",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/a",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 16/16.12",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 16/16.8/a"
+      ],
+      "status": "supported",
+      "cited": [
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/a",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 15/15.1/b",
+        "energyxxiltd-05-08-2015-ex-10-13-transportation-agreement|body|ARTICLE 16/16.12"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The Shipper may assign all rights and obligations only with the prior written consent of the Transporter. No assignment or transfer is effective as to the Transporter unless and until the Transporter has been provided written notice thereof. The Transporter may withhold consent in its sole discretion. The agreement is for the sole and exclusive benefit of the Parties hereto.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 18.91,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement",
+      "category": "Rofr/Rofo/Rofn",
+      "question": "Rofr/Rofo/Rofn. Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?",
+      "gold": [
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.15/2.15.4"
+      ],
+      "retrieved": [
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.15/2.15.4",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.2/6.2.2",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.2",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.3",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.15/2.15.1/f/Section 11.4"
+      ],
+      "status": "supported",
+      "cited": [
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.15/2.15.4",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.2/6.2.2",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.2",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/6.3",
+        "vaxcyte-inc-05-22-2020-ex-10-19-supply-agreement|body|I/2.15/2.15.1/f/Section 11.4"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "Clause I/2.15/2.15.4 grants SutroVax the first right to obtain Extract Manufactured by an Alternate Supplier once qualified. This right is limited to obtaining the Extract up to a Capacity established pursuant to the Transfer Addendum for a specific period. The clause does not grant a right of first refusal, offer, or negotiation to purchase, license, market, or distribute equity interest, technology, assets, products, or services. Section 11.4 clarifies that a Transfer Addendum shall not include provisions granting SutroVax rights to obtain or use Sutro Core Know-How.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 31.24,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement",
+      "category": "Anti-Assignment",
+      "question": "Anti-Assignment. Is consent or notice required of a party if the contract is assigned to a third party?",
+      "gold": [
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|17/h",
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|2/b"
+      ],
+      "retrieved": [
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|17/h",
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|7/b",
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|13/Section 13",
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|14/b",
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|12/a/iii"
+      ],
+      "status": "supported",
+      "cited": [
+        "ideanomicsinc-20151124-8-k-ex-10-2-9354744-ex-10-2-content-license-agreement|body|17/h"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "Neither party may assign its rights, duties, or obligations under this Agreement to any third party without the other party's prior written consent. The Licensee may assign rights and obligations to an Affiliate or subsidiary with the prior written consent of the Licensor. The Licensor may assign rights and obligations to its Affiliates or subsidiaries without the other party's approval. Either party may assign the Agreement in its entirety to a purchaser of all or substantially all of its business or assets pertaining to the line of business without the other party's approval.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 24.82,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7",
+      "category": "License Grant",
+      "question": "License Grant. Does the contract contain a license granted by one party to its counterparty?",
+      "gold": [
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/a",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/b",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/c",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/d",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/e",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/f"
+      ],
+      "retrieved": [
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/a",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/f",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/b",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/e"
+      ],
+      "status": "supported",
+      "cited": [
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/a",
+        "fulucaiproductionsltd-20131223-10-q-ex-10-9-8368347-ex-10-9-content-lic-32e3f1f7|body|1/b"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The contract contains a Grant of License and Rights where Producer grants a license to ConvergTV. Producer grants ConvergTV the right and license to Distribute the Program within the Licensed Territory for the License Term. The license includes rights to copy, reproduce, create derivative works, sell copies, and sublicense or assign some or all of these rights. Producer further grants ConvergTV the right and license to Distribute the Program on any ConvergTV channel or other distribution outlets.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 24.26,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca",
+      "category": "Post-Termination Services",
+      "question": "Post-Termination Services. Is a party subject to obligations after the termination or expiration of a contract, including any post-termination transition, payment, transfer of IP, wind-down, last-buy, or similar commitments?",
+      "gold": [
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.6/a"
+      ],
+      "retrieved": [
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.7",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE II/2.1/b",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.6/b",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.6/a",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE X/10.17"
+      ],
+      "status": "supported",
+      "cited": [
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.7",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.6/a",
+        "lejuholdingsltd-20140121-drs-on-f-1-ex-10-26-8473102-ex-10-26-content-l-af885dca|body|ARTICLE VI/6.6/b"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The duties and obligations under Articles IV, VI, VIII, IX, X, and Section 7.2 shall survive any termination or expiration of the Agreement. Upon termination (but not expiration) of the Agreement, Licensee may use Licensed Domain Names and Licensed Content for a limited period not to exceed ninety (90) days to transition to another solution. Upon expiration of the Agreement or such 90-day period, all rights granted to Licensee shall immediately cease and Licensee shall immediately discontinue all use. Upon termination or expiration of the Agency Agreement (other than as described in Section 6.5), Licensee's rights under Section 2.1(b) are terminated and Licensee shall immediately discontinue all use.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 25.53,
+      "error": null
+    },
+    {
+      "kind": "answerable",
+      "doc_id": "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement",
+      "category": "Exclusivity",
+      "question": "Exclusivity. Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+      "gold": [
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|3/d/i",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|3/d/ii"
+      ],
+      "retrieved": [
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|14",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|15/d/iv",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|9/b",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|body|1/h",
+        "stampscominc-20001114-10-q-ex-10-47-2631630-ex-10-47-co-branding-agreement|exhibit:exhibit-c|18/d"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.37,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae",
+      "category": "Irrevocable Or Perpetual License",
+      "question": "Irrevocable Or Perpetual License. Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+      "gold": [],
+      "retrieved": [
+        "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae|body|20",
+        "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae|body|6",
+        "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae|body|22",
+        "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae|body|13",
+        "emmiscommunicationscorp-20191125-8-k-ex-10-6-11906433-ex-10-6-marketing-8bec08ae|body|7"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.34,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "operaltd-04-30-2020-ex-4-14-service-agreement",
+      "category": "Price Restrictions",
+      "question": "Price Restrictions. Is there a restriction on the\u00a0 ability of a party to raise or reduce prices of technology, goods, or\u00a0 services provided?",
+      "gold": [],
+      "retrieved": [
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|6/6.3",
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|6/6.5",
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|4/4.3",
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|6/6.4",
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|3/3.2/a"
+      ],
+      "status": "supported",
+      "cited": [
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|6/6.4",
+        "operaltd-04-30-2020-ex-4-14-service-agreement|body|6/6.3"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The Fee may be changed by mutual agreement in writing between Mobimagic and PC Financial according to the service content, complexity of services involved or arm's length principles. The Fee provided is exclusive of Goods and Service Tax (GST) which may be levied under Reverse Charge Mechanism. Any respective taxes for each party will be the responsibility by each party. If law requires that taxes be withheld PC Financial shall (a) deduct those taxes from the Fee; (b) pay the taxes to the proper governmental body; (c) send evidence of the obligation and proof of tax payment to Mobimagic; (d) remit the Fee amount, after deductions and withholding; and (e) cooperate with Mobimagic to obtain refunds of such taxes if there Is any preferential tax treatment available.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 19.33,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4",
+      "category": "Insurance",
+      "question": "Insurance. Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+      "gold": [],
+      "retrieved": [
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|B",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C/3.0",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|A"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.18,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1",
+      "category": "Renewal Term",
+      "question": "Renewal Term. What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+      "gold": [],
+      "retrieved": [
+        "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1|body|4",
+        "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1|body|11/a",
+        "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1|body|2/b/i",
+        "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1|body|8/c",
+        "glumobileinc-20070319-s-1a-ex-10-09-436630-ex-10-09-content-license-agreement1|body|15/c"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.57,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4",
+      "category": "License Grant",
+      "question": "License Grant. Does the contract contain a license granted by one party to its counterparty?",
+      "gold": [],
+      "retrieved": [
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C/3.0",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|B",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|A"
+      ],
+      "status": "supported",
+      "cited": [
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C/3.0",
+        "cardlyticsinc-20180112-s-1-ex-10-16-11002987-ex-10-16-maintenance-agreement4|body|C"
+      ],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "The contract states that 'The Software License and Maintenance will be provided at no charge.' The agreement defines the software as 'Cardlytics OPS (Offer Placement System) Version Installation Guides Computer: database servers, application.' Maintenance Services are described as 'No-charge Maintenance Services' provided from the Delivery Date through the Warranty Period. The contract does not explicitly use the phrase 'license granted' but indicates provision of software and maintenance at no charge.",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 24.58,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce",
+      "category": "Uncapped Liability",
+      "question": "Uncapped Liability. Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+      "gold": [],
+      "retrieved": [
+        "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce|body|8/b/i",
+        "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce|body|7/a",
+        "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce|exhibit:schedule-b|p1",
+        "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce|body|8/b/iv",
+        "bellringbrandsinc-20190920-s-1-ex-10-12-11817081-ex-10-12-manufacturing-316aa5ce|body|11/a"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.94,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement",
+      "category": "Warranty Duration",
+      "question": "Warranty Duration. What is the duration of any\u00a0 warranty against defects or errors in technology, products, or services\u00a0 provided under the contract?",
+      "gold": [],
+      "retrieved": [
+        "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement|body|C/ARTICLE 1",
+        "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement|body|C/1.2",
+        "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement|body|C/1.2/c",
+        "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement|exhibit:annex-a|p1/3.3",
+        "slingerbaginc-05-27-2020-ex-10-7-consulting-agreement|body|C/3.2"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 4.88,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement",
+      "category": "Volume Restriction",
+      "question": "Volume Restriction. Is there a fee increase or consent requirement, etc. if one party\u2019s use of the product/services exceeds certain threshold?",
+      "gold": [],
+      "retrieved": [
+        "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement|body|28",
+        "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement|body|4/D",
+        "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement|body|4/A",
+        "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement|body|34",
+        "ftenetworks-inc-02-18-2016-ex-99-4-strategic-alliance-agreement|body|35"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 9.91,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4",
+      "category": "Irrevocable Or Perpetual License",
+      "question": "Irrevocable Or Perpetual License. Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+      "gold": [],
+      "retrieved": [
+        "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4|body|3/1.1/iv/v#2",
+        "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4|body|3/3.1",
+        "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4|body|3/6.2",
+        "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4|body|3/3.2",
+        "phoenixnewmedialtd-20110421-f-1-ex-10-17-6958322-ex-10-17-content-licen-cd7b3cd4|body|3/7.1"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 6.3,
+      "error": null
+    },
+    {
+      "kind": "unanswerable",
+      "doc_id": "vapotherm-inc-manufacturing-and-supply-agreement",
+      "category": "License Grant",
+      "question": "License Grant. Does the contract contain a license granted by one party to its counterparty?",
+      "gold": [],
+      "retrieved": [
+        "vapotherm-inc-manufacturing-and-supply-agreement|body|ARTICLE 11/11.1/e",
+        "vapotherm-inc-manufacturing-and-supply-agreement|body|ARTICLE 10/10.4/e",
+        "vapotherm-inc-manufacturing-and-supply-agreement|body|ARTICLE 10/10.4/d",
+        "vapotherm-inc-manufacturing-and-supply-agreement|body|ARTICLE 12/12.4",
+        "vapotherm-inc-manufacturing-and-supply-agreement|body|ARTICLE 12/12.2/b"
+      ],
+      "status": "not_found",
+      "cited": [],
+      "invalid": [],
+      "uncited": 0,
+      "answer": "",
+      "model": "qwen3.5:9b",
+      "k": 5,
+      "latency_s": 8.35,
+      "error": null
+    }
+  ]
+}
