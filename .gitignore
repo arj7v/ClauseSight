@@ -37,3 +37,6 @@ dist/
 
 # --- demo contracts: public SEC filings from CUAD (CC BY 4.0); see examples/README.md ---
 !/examples/*.pdf
+
+# --- public, redacted report copies ---
+!/reports/public/*.pdf
